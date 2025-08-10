@@ -1,0 +1,115 @@
+/* General Styles */
+body{
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+}
+
+.body {
+    margin: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#bg-video {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1; /* Push video behind content */
+  object-fit: cover;
+}
+/* Player Container */
+.player {
+    display: flex;
+    position: relative;
+    z-index: 0;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    width: 600px;
+   /*background: rgba(255, 255, 255, 0.21);*/
+    backdrop-filter:blur(10px);
+    border-radius: 10px;
+}
+
+
+.info {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#albumArt {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* Controls Section */
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.icon-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin: 0 10px;
+    color: #fff;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.icon-button:hover {
+    color: #1db954; /* Highlight color on hover */
+}
+
+/* Active State for Shuffle and Loop Buttons */
+.icon-button.active {
+    color: #1db954; /* Green color to indicate active state */
+}
+
+/* Sliders and Labels */
+.slider-container {
+    width: 100%;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.slider-container label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="range"] {
+    width: calc(100% - 60px);
+    margin: 0 30px;
+   
+    height: 5px;
+    color: #2b2929;
+    outline: none;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+
+/* Slider Values */
+.slider-values {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #aaa;
+    margin-inline:30px;
+}

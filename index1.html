@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+      <video autoplay muted loop id="bg-video">
+  <source src="videos/background.mp4" type="video/mp4">
+  Your browser does not support HTML5 video.
+</video>
+    <div class="body">
+        <div class="player">
+            <div class="info">
+                <h2 id="songName">Song Name</h2>
+                <p id="artistName">Artist Name</p>
+                <img id="albumArt" src="" alt="Album Art">
+            </div>
+            <div class="controls">
+                <button id="shuffle" class="icon-button">
+                    <i class="fas fa-random"></i>
+                </button>
+                <button id="previous" class="icon-button">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button id="playPause" class="icon-button">
+                    <i id="playPauseIcon" class="fas fa-play"></i>
+                </button>
+                <button id="next" class="icon-button">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+                <button id="loop" class="icon-button">
+                    <i class="fas fa-redo"></i>
+                </button>
+            </div>
+            <div class="slider-container">
+                <label for="progressBar">Progress</label>
+                <input type="range" id="progressBar" value="0" min="0" max="100">
+                <div class="slider-values">
+                    <span id="progressMin">0:00</span>
+                    <span id="progressMax">0:00</span>
+                </div>
+            </div>
+            <div class="slider-container">
+                <label for="volumeControl">Volume</label>
+                <input type="range" id="volumeControl" value="100" min="0" max="100">
+                <div class="slider-values">
+                    <span id="volumeMin">0</span>
+                    <span id="volumeMax">100</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="sample.js"></script>
+</body>
+</html>
